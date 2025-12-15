@@ -1,0 +1,74 @@
+#EXTM3U
+
+#EXTGRP:Entertainment
+#EXTINF:-1,Star Bharat
+http://example.com/streams/star_bharat.m3u8
+#EXTINF:-1,Sony Entertainment Television
+http://example.com/streams/sony_ent.m3u8
+#EXTINF:-1,Sony SAB
+http://example.com/streams/sony_sab.m3u8
+#EXTINF:-1,Zee TV
+http://example.com/streams/zee_tv.m3u8
+#EXTINF:-1,Star Plus
+http://example.com/streams/star_plus.m3u8
+#EXTINF:-1,&TV
+http://example.com/streams/and_tv.m3u8
+#EXTINF:-1,Example Entertainment Link 1
+http://example.com/example/ent_link_1.m3u8
+#EXTINF:-1,Example Channel 2
+http://example.com/example/ent_link_2.m3u8
+#EXTINF:-1,Example Channel 3
+http://example.com/example/ent_link_3.m3u8
+
+#EXTGRP:Movies
+#EXTINF:-1,Star Gold
+http://example.com/streams/star_gold.m3u8
+#EXTINF:-1,Star Gold 2
+http://example.com/streams/star_gold2.m3u8
+#EXTINF:-1,Star Gold Select
+http://example.com/streams/star_gold_select.m3u8
+#EXTINF:-1,Star Gold Romance
+https://dishmt.slivcdn.com/hls/live/2011745-b/SonyMaxSD/master.m3u8?hdnea=exp=1765802073~acl=/%2a~id=37728784800117414348141069185892~hmac=55e5b2feaf0676a422613fccbd3ed75ca177a27c7394e82fd0320c02b647dfe0
+http://example.com/streams/sony_max.m3u8
+#EXTINF:-1,Sony Max 2
+http://example.com/streams/sony_max2.m3u8
+#EXTINF:-1,Zee Cinema
+http://example.com/streams/zee_cinema.m3u8
+#EXTINF:-1,Zee Bollywood
+http://example.com/streams/zee_bollywood.m3u8
+#EXTINF:-1,& Pictures
+http://example.com/streams/and_pictures.m3u8
+#EXTINF:-1,Example Movie Stream 1
+http://example.com/example/movie_link_1.mp4
+#EXTINF:-1,Example Movie Stream 2
+http://example.com/example/movie_link_2.m3u8
+
+#EXTGRP:Kids
+#EXTINF:400,Kids Cartoon - Episode 1
+http://example.com/kids/cartoon_ep1.mp4
+#EXTINF:-1,Kids Learning Channel
+http://example.com/streams/kids_learning.m3u8
+#EXTINF:-1,Example Kids Channel 1
+http://example.com/example/kids_link_1.m3u8
+#EXTINF:-1,Example Kids Channel 2
+http://example.com/example/kids_link_2.m3u8
+
+#EXTGRP:Sports
+#EXTINF:-1,Star Sports 1 Hindi
+http://example.com/streams/star_sports1_hindi.m3u8
+#EXTINF:-1,Star Sports 2 Hindi
+http://example.com/streams/star_sports2_hindi.m3u8
+#EXTINF:-1,Sony Ten 1
+http://example.com/streams/sony_ten1.m3u8
+#EXTINF:-1,Sony Ten 2
+http://example.com/streams/sony_ten2.m3u8
+#EXTINF:-1,Sony Ten 3
+http://example.com/streams/sony_ten3.m3u8
+#EXTINF:-1,Sony Ten 4
+http://example.com/streams/sony_ten4.m3u8
+#EXTINF:-1,Live Cricket Match - India vs Australia
+http://example.com/streams/cricket_live.m3u8
+#EXTINF:-1,Football Highlights - Premier League
+http://example.com/vod/football_highlights.mp4
+#EXTINF:-1,Example Sports Link 3
+http://example.com/example/sports_link_3.m3u8
